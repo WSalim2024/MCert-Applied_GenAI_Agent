@@ -1,0 +1,34 @@
+# --- Python Basics ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# --- Virtual Environments ---
+venv/
+env/
+.env
+.venv/
+
+# --- IDE Settings (PyCharm/VSCode) ---
+.idea/
+.vscode/
+*.swp
+
+# --- Mac OS Junk ---
+.DS_Store
+
+# --- Streamlit Specific ---
+.streamlit/secrets.toml
+
+# --- Hugging Face / Machine Learning ---
+# Ignore large model weights if you download them locally
+models/
+cache/
+*.pt
+*.bin
+*.h5
+# Hugging Face default cache usually sits in user home, but good to have safeguards
+hf_cache/
